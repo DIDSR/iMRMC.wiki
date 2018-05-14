@@ -42,4 +42,5 @@ Calculate pathologists’ sensitivity for dataset A
 *For disease cases, if reader’s score is larger than or equal to the threshold (≥3), set the last column for that reader and case to 1 (e.g. since reader2 gave score 4 to case3, set the last column of this row to 1)
 *For disease cases, if reader’s score is lower than threshold (<3), set the last column for that reader and case to 0 (e.g. since reader11 gave score 1 to case3, set the last column of this row to 0)
 *Set all scores (last column) for non-diseases cases to 0.5 (e.g. since case1 is non-disease case, set last column for case1 from all readers to 0.5).
-  
+====Note====
+In GUI and output files, the results are still displayed as AUC but not sensitivity and specificity.
