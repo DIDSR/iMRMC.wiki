@@ -1,0 +1,40 @@
+== Can iMRMC analyze binary data?==
+
+Yes! The iMRMC can analyze binary data and estimate percent correct. The key is to format the data as the input file.
+
+===Transform iMRMC input file for binary data===
+====1. Edit truth data====
+*Set the last column for each case to 1
+*Add 5 dummy cases with last columns equal to 0.
+====2. Edit score data====  
+*The last column of original cases is whether the reader decision is agreed with truth (Agree: 1, Disagree: 0) but not his decision for the case. 
+*The last column of the 5 dummy cases is 0.5 as following table.
+{| class="wikitable" style="float:left; margin-right: 10px;"
+|-
+! Case truth
+! Reader decision
+! Binary decision
+|- 
+| rowspan="2" | Disease case
+| Disease
+| 1
+|-
+| Non-disease 
+| 0
+|-
+| Non-disease case
+| Does not matter
+| 0.5
+|-
+| rowspan="2"| Non-disease case
+| Disease
+| 0
+|-
+| Non-disease
+| 1
+|-
+| Dummy case
+| NA
+| 0.5
+|}
+====3. Example====
