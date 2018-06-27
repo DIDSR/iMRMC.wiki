@@ -8,7 +8,8 @@ Yes! The iMRMC can estimate sensitivity and specificity. However, the key is to 
 Duplicated the reader data with a new different reader ID
 ====3. Example====
 Original input file:
-{| -1
+{|- 
+| -1
 |case1
 |0
 |1
@@ -36,7 +37,8 @@ Original input file:
 |Reader1
 |case2
 |modalityB
-| -0.87}
+| -0.87
+|}
 New input file:
 -1,case1,0,1
 -1,case2,0,0
