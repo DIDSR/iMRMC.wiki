@@ -94,8 +94,8 @@ Input file:
 |0
 |0
 |-
-|Reader2
-|case1
+|Reader1
+|Normal1
 |modalityA
 |1.45
 |-
