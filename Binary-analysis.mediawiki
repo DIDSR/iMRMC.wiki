@@ -34,3 +34,31 @@ Yes! The iMRMC can analyze binary data and estimate percent correct. The key is 
 | 0.5
 |}
 ====3. Example====
+Reading result:
+{| class="wikitable" style="float:left; margin-right: 10px;"
+|-
+! Case ID
+! Case truth
+! Reader1 decision
+! Reader2 decision
+|-  
+|Normal1
+|Non-disease
+|disease
+|non-disease
+|-
+|Normal2
+|Non-disease
+|non-disease
+|disease
+|-
+|Disease1
+|Disease
+|disease
+|non-disease
+|-
+|Disease2
+|Disease
+|non-disease
+|disease
+|}
