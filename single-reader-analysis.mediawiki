@@ -39,9 +39,7 @@ Original input file:
 |modalityB
 | -0.87
 |}
-New input file:
--1,case1,0,1
--1,case2,0,0
+New input file: 
 {|- 
 | -1
 |case1
