@@ -42,22 +42,22 @@ Reading result:
 ! Reader1 decision
 ! Reader2 decision
 |-  
-|Normal1
+|N1
 |Non-disease
 |disease
 |non-disease
 |-
-|Normal2
+|N2
 |Non-disease
 |non-disease
 |disease
 |-
-|Disease1
+|D1
 |Disease
 |disease
 |non-disease
 |-
-|Disease2
+|D2
 |Disease
 |non-disease
 |disease
@@ -65,22 +65,22 @@ Reading result:
 Input file:
 {|- 
 | -1
-|Normal1
+|N1
 |0
 |1
 |-
 | -1
-|Normal2
+|N2
 |0
 |1
 |-
 | -1
-|Disease2
+|D2
 |0
 |1
 |-
 | -1
-|Disease2
+|D2
 |0
 |1
 |-
@@ -95,22 +95,22 @@ Input file:
 |0
 |-
 |Reader1
-|Normal1
+|N1
 |modalityA
-|1.45
+|0
 |-
-|Reader2
-|case1
-|modalityB
-|1.98
-|-
-|Reader2
-|case2
+|Reader1
+|N2
 |modalityA
-| -1.11
+|1
 |-
-|Reader2
-|case2
-|modalityB
-| -0.87
+|Reader1
+|D1
+|modalityA
+|1
+|-
+|Reader1
+|D2
+|modalityA
+|1
 |}
