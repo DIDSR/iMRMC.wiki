@@ -42,11 +42,54 @@ Original input file:
 New input file:
 -1,case1,0,1
 -1,case2,0,0
-Reader1,case1,modalityA,1.45
-Reader1,case1,modalityB,1.98
-Reader1,case2,modalityA,-1.11
-Reader1,case2,modalityB,-0.87
-Reader2,case1,modalityA,1.45
-Reader2,case1,modalityB,1.98
-Reader2,case2,modalityA,-1.11
-Reader2,case2,modalityB,-0.87
+{|- 
+| -1
+|case1
+|0
+|1
+|-
+| -1
+|case2
+|0
+|0
+|-
+|Reader1
+|case1
+|modalityA
+|1.45
+|-
+|Reader1
+|case1
+|modalityB
+|1.98
+|-
+|Reader1
+|case2
+|modalityA
+| -1.11
+|-
+|Reader1
+|case2
+|modalityB
+| -0.87
+|-
+|Reader2
+|case1
+|modalityA
+|1.45
+|-
+|Reader2
+|case1
+|modalityB
+|1.98
+|-
+|Reader2
+|case2
+|modalityA
+| -1.11
+|-
+|Reader2
+|case2
+|modalityB
+| -0.87
+|}
