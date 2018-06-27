@@ -39,7 +39,7 @@ Original input file:
 |modalityB
 | -0.87
 |}
-New input file: 
+New input file: Duplicate reader1's result with a new reader ID "reader2"
 {|- 
 | -1
 |case1
