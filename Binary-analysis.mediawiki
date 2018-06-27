@@ -62,7 +62,7 @@ Reading result:
 |non-disease
 |disease
 |}
-Input file: (assume only one modality "modalityA")
+Input file: (assume only one modality: "modalityA")
 {|- 
 | -1
 |N1
