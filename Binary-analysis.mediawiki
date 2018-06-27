@@ -62,3 +62,55 @@ Reading result:
 |non-disease
 |disease
 |}
+Input file:
+{|- 
+| -1
+|Normal1
+|0
+|1
+|-
+| -1
+|Normal2
+|0
+|1
+|-
+| -1
+|Disease2
+|0
+|1
+|-
+| -1
+|Disease2
+|0
+|1
+|-
+| -1
+|Dummy1
+|0
+|0
+|-
+| -1
+|Dummy2
+|0
+|0
+|-
+|Reader2
+|case1
+|modalityA
+|1.45
+|-
+|Reader2
+|case1
+|modalityB
+|1.98
+|-
+|Reader2
+|case2
+|modalityA
+| -1.11
+|-
+|Reader2
+|case2
+|modalityB
+| -0.87
+|}
