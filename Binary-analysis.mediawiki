@@ -22,10 +22,6 @@ Yes! The iMRMC can analyze binary data and estimate percent correct. The key is 
 | Non-disease 
 | 0
 |-
-| Non-disease case
-| Does not matter
-| 0.5
-|-
 | rowspan="2"| Non-disease case
 | Disease
 | 0
