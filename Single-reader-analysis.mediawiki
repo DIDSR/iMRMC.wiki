@@ -5,7 +5,7 @@ Yes! The iMRMC can analyze single reader data. The key is to format the data as 
 ===Transform iMRMC input file for single reader data=== 
 ====1. Do not need to edit truth data====
 ====2. Edit score data====
-Duplicated the reader data with a new different reader ID
+Duplicated the reader's data with a new different reader ID
 ====3. Example====
 Original input file:
 {|- 
