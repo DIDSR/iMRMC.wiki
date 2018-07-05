@@ -47,22 +47,12 @@ Reading result:
 Input file: (assume only one modality: "modalityA")
 {|- 
 | -1
-|N1
+|Actual1
 |0
 |1
 |-
 | -1
-|N2
-|0
-|1
-|-
-| -1
-|D2
-|0
-|1
-|-
-| -1
-|D2
+|Actual2
 |0
 |1
 |-
@@ -77,22 +67,12 @@ Input file: (assume only one modality: "modalityA")
 |0
 |-
 |Reader1
-|N1
-|modalityA
-|0
-|-
-|Reader1
-|N2
+|Actual1
 |modalityA
 |1
 |-
 |Reader1
-|D1
-|modalityA
-|1
-|-
-|Reader1
-|D2
+|Actual2
 |modalityA
 |0
 |-
@@ -107,22 +87,12 @@ Input file: (assume only one modality: "modalityA")
 |0.5
 |-
 |Reader2
-|N1
-|modalityA
-|1
-|-
-|Reader2
-|N2
+|Actual1
 |modalityA
 |0
 |-
 |Reader2
-|D1
-|modalityA
-|0
-|-
-|Reader2
-|D2
+|Actual2
 |modalityA
 |1
 |-
