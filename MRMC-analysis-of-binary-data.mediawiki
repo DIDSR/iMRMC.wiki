@@ -3,7 +3,7 @@
 Yes! The iMRMC can analyze binary data and estimate percent correct. The key is how to format the data as the input file.
 
 ===Data===
-Your binary data is a set of "success" observations. One observation corresponds to one reader evaluating one case in one modality. The reader either gets the case correct (1 = one) or not (0 = zero). We need to map this data into the [[ROC data|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]] that iMRMC expects as following.
+Your binary data is a set of "success" observations. One observation corresponds to one reader evaluating one case in one modality. The reader either gets the case correct (1 = one) or not (0 = zero). We need to map this data into the [[ROC data (introduced in manual)|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]] that iMRMC expects as following.
 
 ====1. Case truth state====
 *Let the all actual binary data cases be the disease cases: set the last column for all original cases to 1
