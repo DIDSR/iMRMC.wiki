@@ -1,6 +1,11 @@
 == Can iMRMC analyze binary data?==
 
-Yes! The iMRMC can analyze binary data and estimate percent correct. The key is to format the data as the input file.
+Yes! The iMRMC can analyze binary data and estimate percent correct. The key is how to format the data as the input file.
+
+===Data===
+Your binary data is a set of "success" observations. One observation corresponds to one reader evaluating one case in one modality. The reader either gets the case correct (1 = one) or not (0 = zero). We need to map this data into the ROC data that iMRMC expects. Specifically, we let the actual binary data cases be the disease cases, and we will create fake non-disease cases.
+
+Please refer to the iMRMC documentation for information on how to create an input file of ROC scores. 
 
 ===Transform iMRMC input file for binary data===
 ====1. Edit truth data====
