@@ -33,29 +33,16 @@ Reading result:
 {| class="wikitable" style="float:left; margin-right: 10px;"
 |-
 ! Case ID
-! Case truth
 ! Reader1 decision
 ! Reader2 decision
 |-  
-|N1
-|Non-disease
-|disease
-|non-disease
+|Actual1
+|Correct
+|Incorrect
 |-
-|N2
-|Non-disease
-|non-disease
-|disease
-|-
-|D1
-|Disease
-|disease
-|non-disease
-|-
-|D2
-|Disease
-|non-disease
-|disease
+|Actual2
+|Incorrect
+|Correct
 |}
 Input file: (assume only one modality: "modalityA")
 {|- 
