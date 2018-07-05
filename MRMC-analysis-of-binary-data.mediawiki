@@ -9,7 +9,7 @@ Your binary data is a set of "success" observations. One observation corresponds
 *Let the all actual binary data cases be the disease cases: set the last column for all actual cases to 1
 *Create fake non-disease cases: add 5 fake cases with last columns equal to 0.
 ====2. Reader decision====  
-*The last column of actual cases is whether the reader decision is correct (Correct : 1, Incorrect: 0) but not his decision for the case. 
+*The last column of actual cases is whether the reader decision is correct (Correct : 1, Incorrect: 0), but not his decision for the case. 
 *The last column of the 5 fake cases is 0.5 as following table.
 {| class="wikitable" style="float:left; margin-right: 10px;"
 |-
