@@ -33,7 +33,7 @@ Please refer to the iMRMC documentation for information on how to create an inpu
 | Non-disease
 | 1
 |-
-| Dummy case
+| Fake case
 | NA
 | 0.5
 |}
@@ -89,12 +89,12 @@ Input file: (assume only one modality: "modalityA")
 |1
 |-
 | -1
-|Dummy1
+|Fake1
 |0
 |0
 |-
 | -1
-|Dummy2
+|Fake2
 |0
 |0
 |-
