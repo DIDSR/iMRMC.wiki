@@ -1,6 +1,6 @@
 == Can iMRMC analyze single reader data?==
 
-Yes! The iMRMC can analyze single reader data. The key is to format the data as the input file. 
+Yes! The iMRMC can analyze single reader data. The key is how to format the data as the input file. 
 
 ===Transform iMRMC input file for single reader data=== 
 ====1. Do not need to edit truth data====
