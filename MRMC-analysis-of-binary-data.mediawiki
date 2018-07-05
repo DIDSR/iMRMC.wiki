@@ -44,7 +44,7 @@ Reading result:
 |Incorrect
 |Correct
 |}
-Input file: (assume only one modality: "modalityA")
+Input file: (Add two Fake cases, assume only one modality: "modalityA")
 {|- 
 | -1
 |Actual1
