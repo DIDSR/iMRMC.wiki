@@ -1,8 +1,7 @@
 == Can iMRMC analyze single reader data?==
 
-Yes! The iMRMC can analyze single reader data. The key is how to format the data as the input file. First, create [[ROC data input file following the document|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]]
+Yes! The iMRMC can analyze single reader data. The key is how to format the data as the input file. First, create [[ROC data input file following the document|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]]. Then, edit the input file as following.
 
-===Transform iMRMC input file for single reader data=== 
 ====1. Do not need to edit truth data====
 ====2. Edit score data====
 Duplicated the reader's data with a new different reader ID.
