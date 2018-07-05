@@ -17,11 +17,10 @@ Your binary data is a set of "success" observations. One observation corresponds
 ! Reader decision
 ! Binary decision
 |- 
-| Actual case
+| rowspan="2" |Actual case
 | Correct
 | 1
 |-
-| Actual case
 | Incorrect
 | 0
 |-
