@@ -1,6 +1,6 @@
 == Can iMRMC estimate sensitivity and specificity?==
 
-Yes! The iMRMC can estimate sensitivity and specificity. However, the key is to format the data as the input file. The first 3 columns are the same as the input for AUC analysis of ROC data. The last column now represents the zero-one (negative-positive) binary decision.  
+Yes! The iMRMC can estimate sensitivity and specificity. However, the key is to format the data as the input file. Your should starting with [[ROC data|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]], which means you have disease and non-disease cases. The first 3 columns are the same as the input for AUC analysis of ROC data. The last column now represents the zero-one (negative-positive) binary decision.  
 ===Transform iMRMC input file for Sensitivity or Specificity Analysis=== 
 ====1. Do not need to edit truth data====
 ====2. Edit score data====
