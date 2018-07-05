@@ -13,23 +13,17 @@ Your binary data is a set of "success" observations. One observation corresponds
 *The last column of the 5 fake cases is 0.5 as following table.
 {| class="wikitable" style="float:left; margin-right: 10px;"
 |-
-! Case truth
+! Case Category
 ! Reader decision
 ! Binary decision
 |- 
-| rowspan="2" | Disease case
-| Disease
+| Actual case
+| Correct
 | 1
 |-
-| Non-disease 
+| Actual case
+| Incorrect
 | 0
-|-
-| rowspan="2"| Non-disease case
-| Disease
-| 0
-|-
-| Non-disease
-| 1
 |-
 | Fake case
 | NA
