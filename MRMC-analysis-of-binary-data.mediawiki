@@ -3,16 +3,18 @@
 Yes! The iMRMC can analyze binary data and estimate reader-averaged percent correct. The key is how to format the data as the input file.
 
 ===Data===
-Your binary data is a set of "success" observations. One observation corresponds to one reader evaluating one case in one modality. The reader either gets the case correct (1 = one) or not (0 = zero). We need to map this data into the [[ROC data (introduced in manual)|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]] that iMRMC expects.
+Your binary data is a set of "success" observations. One observation corresponds to one reader evaluating one case in one modality. The reader either gets the case correct (1 = one) or not (0 = zero). We need to map this data into an input file of ROC data that iMRMC expects. [[Please read the documentation here |http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]]
 
-The first section of an iMRMC input contains the study description. After the study description, we specify the truth status of each case and then the data after is "BEGIN DATA:". You may include any free text
+The first section of an iMRMC input file contains the study description. After the study description, we specify the truth status of each case and then the data. This section begins with "BEGIN DATA:" and has 4 comma  rows: readerID, caseID, modalityID, and score.
 
 ====1. Create the rows specifying the truth state of each case====
-*Let the cases corresponding to your actual binary data be the ROC disease cases. If you have N1 cases, there will be N1 rows specifying your cases as disease cases. Each row starts with a readerID: set the last column for all actual cases to 1.
-*Create fake non-disease cases: add 5 fake cases with last columns equal to 0.
-====2. Reader decision====  
-*The last column of actual cases is whether the reader decision is correct (Correct : 1, Incorrect: 0), but not his decision for the case. 
-*The last column of the 5 fake cases is 0.5 as following table.
+*Let the cases corresponding to your actual binary data be the ROC "disease cases". If you have N1 cases, there will be N1 rows specifying your cases as disease cases. Each row starts with "truth" as the readerID, then you need to give a unique caseID to each case, then specify "truth" as the modalityID, and then the score is 1 for "disease".
+*Next we create 5 fake ROC "non-disease" cases. Each row starts with "truth" as the readerID, then create a fake caseID for each case ("fake1", "fake2", ... "fake5"), then specify "truth" as the modalityID, and the score is 0 for "non-disease".
+
+====2. Create the rows specifying the "success" observations====  
+*Map each of your binary "success" observations to a row of the input file. Each row corresponds to a readerID, caseID, modalityID, and the observation success result (Correct=1, Incorrect=0). 
+*Create fake observations of the ROC "non-disease" cases. For each reader, fake case, and modality create a fake observation with the score = 0.5.
+
 {| class="wikitable" style="float:left; margin-right: 10px;"
 |-
 ! Case Category
