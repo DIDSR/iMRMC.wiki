@@ -50,24 +50,29 @@ Reading result:
 |}
 Input file: (Add two Fake cases, assume only one modality: "modalityA")
 {|- 
-| -1
+! readerID
+! caseID
+! modalityID
+! score
+|-
+| truth
 |Actual1
-|0
+|truth
 |1
 |-
-| -1
+| truth
 |Actual2
-|0
+|truth
 |1
 |-
-| -1
+| truth
 |Fake1
-|0
+|truth
 |0
 |-
-| -1
+| truth
 |Fake2
-|0
+|truth
 |0
 |-
 |Reader1
