@@ -7,86 +7,91 @@ Yes! The iMRMC can analyze single reader data. The key is how to format the data
 Duplicate the single reader's data with a new and different reader ID.
 ====3. Example====
 Original input file:
-{|- 
-| -1
-|case1
-|0
+{|-
+!readerID
+!caseID
+!modalityID
+!score
+|- 
+| truth
+|posCase1
+|truth
 |1
 |-
-| -1
-|case2
-|0
+| truth
+|negCase1
+|truth
 |0
 |-
 |Reader1
-|case1
+|posCase1
 |modalityA
 |1.45
 |-
 |Reader1
-|case1
+|posCase1
 |modalityB
 |1.98
 |-
 |Reader1
-|case2
+|negCase1
 |modalityA
 | -1.11
 |-
 |Reader1
-|case2
+|negCase1
 |modalityB
 | -0.87
 |}
 New input file: Duplicate reader1's result with a new reader ID "reader2"
 {|- 
-| -1
-|case1
-|0
+| truth
+|posCase1
+|truth
 |1
 |-
-| -1
-|case2
-|0
+| truth
+|negCase1
+|truth
 |0
 |-
 |Reader1
-|case1
+|posCase1
 |modalityA
 |1.45
 |-
 |Reader1
-|case1
+|posCase1
 |modalityB
 |1.98
 |-
 |Reader1
-|case2
+|negCase1
 |modalityA
 | -1.11
 |-
 |Reader1
-|case2
+|negCase1
 |modalityB
 | -0.87
 |-
 |Reader2
-|case1
+|posCase1
 |modalityA
 |1.45
 |-
 |Reader2
-|case1
+|posCase1
 |modalityB
 |1.98
 |-
 |Reader2
-|case2
+|negCase1
 |modalityA
 | -1.11
 |-
 |Reader2
-|case2
+|negCase1
 |modalityB
 | -0.87
 |}
