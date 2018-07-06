@@ -1,12 +1,14 @@
 == Can iMRMC analyze binary data?==
 
-Yes! The iMRMC can analyze binary data and estimate percent correct. The key is how to format the data as the input file.
+Yes! The iMRMC can analyze binary data and estimate reader-averaged percent correct. The key is how to format the data as the input file.
 
 ===Data===
-Your binary data is a set of "success" observations. One observation corresponds to one reader evaluating one case in one modality. The reader either gets the case correct (1 = one) or not (0 = zero). We need to map this data into the [[ROC data (introduced in manual)|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]] that iMRMC expects as following.
+Your binary data is a set of "success" observations. One observation corresponds to one reader evaluating one case in one modality. The reader either gets the case correct (1 = one) or not (0 = zero). We need to map this data into the [[ROC data (introduced in manual)|http://didsr.github.io/iMRMC/000_iMRMC/userManualHTML/4_1_1_study_raw_data.htm?ms=AA%3D%3D&st=MA%3D%3D&sct=MA%3D%3D&mw=MjQw]] that iMRMC expects.
 
-====1. Case truth state====
-*Let the all actual binary data cases be the disease cases: set the last column for all actual cases to 1.
+The first section of an iMRMC input contains the study description. After the study description, we specify the truth status of each case and then the data after is "BEGIN DATA:". You may include any free text
+
+====1. Create the rows specifying the truth state of each case====
+*Let the cases corresponding to your actual binary data be the ROC disease cases. If you have N1 cases, there will be N1 rows specifying your cases as disease cases. Each row starts with a readerID: set the last column for all actual cases to 1.
 *Create fake non-disease cases: add 5 fake cases with last columns equal to 0.
 ====2. Reader decision====  
 *The last column of actual cases is whether the reader decision is correct (Correct : 1, Incorrect: 0), but not his decision for the case. 
