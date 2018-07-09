@@ -13,7 +13,7 @@ The first section of an iMRMC input file contains the study description. After t
 
 ====2. Create the rows specifying the "success" observations====  
 *Map each of your binary "success" observations to a row of the input file. Each row corresponds to a readerID, caseID, modalityID, and the observation success result (Correct=1, Incorrect=0). 
-*Create fake observations of the ROC "non-disease" cases. For each reader, fake case, and modality create a fake observation with the score = 0.5.
+*Create fake observations of the ROC "non-disease" cases. For each reader, fake case, and modality where there are actual cases, create a fake observation with the score = 0.5. If a reader does not read in a modality, don't bother creating fake data for that modality.
 
 {| class="wikitable" style="float:left; margin-right: 10px;"
 |-
