@@ -1,2 +1,2 @@
-[[Gallas2018_VIPER]]
-[[Zabala2018-colorScaleEffects]]
+* [[Gallas2018_VIPER]]
+* [[Zabala2018-colorScaleEffects]]
