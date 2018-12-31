@@ -1,6 +1,6 @@
 Under construction.
 
-# Supplementary materials: Impact of prevalence and case distribution in lab-based diagnostic imaging studies
+# Impact of prevalence and case distribution in lab-based diagnostic imaging studies
 
 **Citation**: Gallas, B. D.; Chen, W.; Cole, E.; Ochs, R.; Petrick, N. A.; Pisano, E. D.; Sahiner, B.; Samuelson, F. W. & Myers, K. J. (2018 accepted), 'Impact of Prevalence and Case Distribution in Lab-based Diagnostic Imaging Studies', J Med Img.
 
