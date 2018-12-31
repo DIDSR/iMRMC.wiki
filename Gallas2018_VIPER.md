@@ -19,11 +19,12 @@ The original manuscript was prepared using R-markdown ([LINK](https://github.com
 
 There are four data objects that are available in the R package.
 * [dmistData](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/dmistData.html)
+** Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/dmistData.csv))
 * [viperObservations](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperObservations.html)
 * [viperReaderQualifications](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperReaderQualifications.html)
 * [viperSummary](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperSummary.html)
 
-Documentation for these data objects is also available as a pdf [LINK.](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)
+Documentation for these data objects is also available as a pdf ([LINK.](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf))
 
 ### Reader Data
 The individual observations of each reader reading each case are the reader data. Each observation is a row of raw data. There are two reader data files. The files differ on the number of days of follow-up for non-cancer. Cancer is based on pathological verification.
