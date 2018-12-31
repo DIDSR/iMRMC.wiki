@@ -18,7 +18,7 @@ The original manuscript was prepared using R-markdown ([LINK](https://github.com
 ## Data objects and files
 
 There are four data objects that are available in the R package:
-* [dmistData](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/man/dmistData.html)
+* [dmistData](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/dmistData.html)
 * [viperObservations](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperObservations.html)
 * [viperReaderQualifications]()
 * [viperSummary]()
