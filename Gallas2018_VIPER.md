@@ -15,7 +15,19 @@ We have created an R data package named "viperData" that contains the VIPER data
 
 The original manuscript was prepared using R-markdown ([LINK](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/viperPaper/VIPERpaper-JMI.Rmd)). An R Markdown document is written in markdown (an easy-to-write plain text format) and contains chunks of embedded R code.
 
-##
+## Raw data (.csv)
 
-Here are links to the R-markdown file and the data that created Gallas2018_J-Med-Img.
+### Reader Data
+The individual observations of each reader reading each case are the reader data. Each observation is a row of raw data. There are two reader data files. The files differ on the number of days of follow-up for non-cancer. Cancer is based on pathological verification.
+* [VIPER reader data with 455 days of follow up.](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperObs455.csv?raw=true) This is the data used in the manuscript.
+* [VIPER reader data with 365 days of follow up.](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperObs365.csv?raw=true)
 
+### Reader Qualifications
+
+This data contains the information from the VIPER reader recruitment qualification forms.
+* [viperReaderQualifications.csv](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/data-raw/viperReaderQualifications.csv)
+
+### DMIST data
+
+This data was manually translated from Pisano2005_NEJM_v353p1773 and its supplement.
+* [dmistData.csv](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/dmistData.csv)
