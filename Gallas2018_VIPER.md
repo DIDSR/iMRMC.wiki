@@ -19,24 +19,15 @@ The original manuscript was prepared using R-markdown ([LINK](https://github.com
 
 There are four data objects that are available in the R package.
 * [dmistData](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/dmistData.html)
-** Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/dmistData.csv))
+  * Performance data manually translated from Pisano2005_NEJM_v353p1773 and its supplement.
+  * Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/dmistData.csv)).
 * [viperObservations](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperObservations.html)
+  * Individual observations of each reader reading each case.
+  * Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperObs455.csv)).
 * [viperReaderQualifications](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperReaderQualifications.html)
+  * Information from the VIPER reader recruitment qualification forms.
+  * Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperReaderQualifications.csv)).
 * [viperSummary](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperSummary.html)
+  * Summary performance statistics of the VIPER observations.
 
-Documentation for these data objects is also available as a pdf ([LINK.](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf))
-
-### Reader Data
-The individual observations of each reader reading each case are the reader data. Each observation is a row of raw data. There are two reader data files. The files differ on the number of days of follow-up for non-cancer. Cancer is based on pathological verification.
-* [VIPER reader data with 455 days of follow up.](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperObs455.csv?raw=true) This is the data used in the manuscript.
-* [VIPER reader data with 365 days of follow up.](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperObs365.csv?raw=true)
-
-### Reader Qualifications
-
-This data contains the information from the VIPER reader recruitment qualification forms.
-* [viperReaderQualifications.csv](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/data-raw/viperReaderQualifications.csv)
-
-### DMIST data
-
-This data was manually translated from Pisano2005_NEJM_v353p1773 and its supplement.
-* [dmistData.csv](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/dmistData.csv)
+Documentation for these data objects is also available as a pdf ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)).
