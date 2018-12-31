@@ -15,6 +15,14 @@ We have created an R data package named "viperData" that contains the VIPER data
 
 The original manuscript was prepared using R-markdown ([LINK](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/viperPaper/VIPERpaper-JMI.Rmd)). An R Markdown document is written in markdown (an easy-to-write plain text format) and contains chunks of embedded R code.
 
+## Data objects and files
+
+There are four data objects that are available in the R package:
+* [dmistData](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/man/dmistData.html)
+* [viperObservations](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperObservations.html)
+* [viperReaderQualifications]()
+* [viperSummary]()
+
 ## Raw data (.csv)
 
 ### Reader Data
