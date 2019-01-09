@@ -8,7 +8,7 @@ Under construction.
 
 We have created an R data package named "viperData" that contains the VIPER data 
 ([Documentation.html](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/00Index.html), 
-([Documentation.pdf](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)),
+([Documentation.pdf](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)),
 an R-markdown file of the original manuscript, and an R-markdown file of a "Supplementary Materials" document. The package can be found at
 * [GitHub Repository](https://github.com/DIDSR/iMRMC/tree/master/Rpackage/viperData)
 * [R package (binary)](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData_1.0.0.zip?raw=true)
