@@ -12,31 +12,31 @@ Under construction. Need to add
 
 ## R Data Package: viperData
 
-We have created an R data package named "viperData" that contains the VIPER data 
-([Documentation.html](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/00Index.html), 
-([Documentation.pdf](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)),
-an R-markdown file of the original manuscript, and an R-markdown file of a "Supplementary Materials" document. The package can be found at
+We have created an R data package named "viperData". This package contains
+* [An R-markdown file of the original manuscript](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.Rmd),
+* [An R-markdown file of a "Supplementary Materials" document](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperSupplementaryMaterials/viperSupplementaryMaterials.Rmd),
+* And the VIPER data ([Documentation.html](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/00Index.html), [Documentation.pdf](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)). 
+
+The viperData R package can be found at
 * [GitHub Repository](https://github.com/DIDSR/iMRMC/tree/master/Rpackage/viperData)
-* [R package (binary)](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData_1.0.0.zip?raw=true)
-* [R package (source)](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData_1.0.0.tar.gz?raw=true)
+* [R package (binary)](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData_1.0.0.zip?raw=true)
+* [R package (source)](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData_1.0.0.tar.gz?raw=true)
 
-## Manuscript R-markdown File
-
-The original manuscript was prepared using R-markdown ([LINK](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.Rmd)). An R Markdown document is written in markdown (an easy-to-write plain text format) and contains chunks of embedded R code.
+An R-markdown file is an easy-to-write plain-text file that contains chunks of embedded R code. This file can be compiled to produce pdf, html, and docx documents.
 
 ## Data objects and files
 
-There are four data objects that are available in the R package.
-* `dmistData`
-  * Performance data manually translated from Pisano2005_NEJM_v353p1773 and its supplement ([Details](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/dmistData.html))
-  * Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/dmistData.csv)).
+There are five data objects that are available in the R package.
 * `viperObservations`
   * Individual observations of each reader reading each case ([Details](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperObservations.html)).
   * Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperObs455.csv)).
+* `viperSummary`
+  * Summary performance statistics of the VIPER observations ([Details](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperSummary.html)).
 * `viperReaderQualifications`
   * Information from the VIPER reader recruitment qualification forms ([Details](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperReaderQualifications.html)).
   * Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/viperReaderQualifications.csv)).
-* `viperSummary`
-  * Summary performance statistics of the VIPER observations ([Details](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/viperSummary.html)).
-
-Documentation for these data objects is also available as a pdf ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)).
+* `dmistData`
+  * Performance data manually translated from Pisano2005_NEJM_v353p1773 and its supplement ([Details](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/dmistData.html))
+  * Also available as a .csv file ([LINK](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/data-raw/dmistData.csv)).
+* `dmistRSsummary`
+  * Performance summaries from DMIST reader studies ([Details](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/dmistRSsummary.html))
