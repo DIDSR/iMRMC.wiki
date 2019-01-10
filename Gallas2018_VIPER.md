@@ -1,4 +1,10 @@
-Under construction.
+Under construction. Need to add
+* Supplementary materials document
+* Description of DMIST reader study data
+* Instructions for Reporting the Numeric (ROC) Score
+* Instructions for Filling Out the Electronic Case Report Form (eCRF)
+* Example Study Description for Participating Radiologists
+
 
 # Impact of prevalence and case distribution in lab-based diagnostic imaging studies
 
