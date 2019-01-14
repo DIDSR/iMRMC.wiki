@@ -13,9 +13,11 @@ Under construction. Need to add
 ## R Data Package: viperData
 
 We have created an R data package named "viperData". This package contains
-* [An R-markdown file of the original manuscript](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.Rmd),
-* [An R-markdown file of a "Supplementary Materials" document](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperSupplementaryMaterials/viperSupplementaryMaterials.Rmd),
-* And the VIPER data ([Documentation.html](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/00Index.html), [Documentation.pdf](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)). 
+* [An R-markdown file of the original manuscript](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.Rmd) ([pdf version](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.pdf)),
+* [An R-markdown file of a "Supplementary Materials" document](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperSupplementaryMaterials/viperSupplementaryMaterials.Rmd) ([pdf version](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/vignettes/viperSupplementaryMaterials/viperSupplementaryMaterials.pdf)),
+* The VIPER data ([Documentation.html](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/00Index.html), [Documentation.pdf](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)),
+* [The VIPER electronic case report form,](https://github.com/DIDSR/iMRMC/blob/gh-pages/000_resources/VIPER/eCRF-v4.pdf) and
+* [The VIPER instructions for ROC scores](https://github.com/DIDSR/iMRMC/blob/gh-pages/000_resources/VIPER/VIPER%20instructions-scoring-v2.pdf)
 
 The viperData R package can be found at
 * [GitHub Repository](https://github.com/DIDSR/iMRMC/tree/master/Rpackage/viperData)
