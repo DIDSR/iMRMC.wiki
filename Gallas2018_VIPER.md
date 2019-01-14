@@ -1,11 +1,3 @@
-Under construction. Need to add
-* Supplementary materials document
-* Description of DMIST reader study data
-* Instructions for Reporting the Numeric (ROC) Score
-* Instructions for Filling Out the Electronic Case Report Form (eCRF)
-* Example Study Description for Participating Radiologists
-
-
 # Impact of prevalence and case distribution in lab-based diagnostic imaging studies
 
 **Citation**: Gallas, B. D.; Chen, W.; Cole, E.; Ochs, R.; Petrick, N. A.; Pisano, E. D.; Sahiner, B.; Samuelson, F. W. & Myers, K. J. (2018 accepted), 'Impact of Prevalence and Case Distribution in Lab-based Diagnostic Imaging Studies', J Med Img.
