@@ -5,7 +5,7 @@
 ## R Data Package: viperData
 
 We have created an R data package named "viperData". This package contains
-* [An R-markdown file of the original manuscript](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.Rmd) ([pdf version](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.pdf)),
+* [An R-markdown file of the original manuscript](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.Rmd) ([pdf version](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/vignettes/viperPaper/VIPERpaper-JMI.pdf)),
 * [An R-markdown file of a "Supplementary Materials" document](https://github.com/DIDSR/iMRMC/raw/master/Rpackage/viperData/vignettes/viperSupplementaryMaterials/viperSupplementaryMaterials.Rmd) ([pdf version](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/vignettes/viperSupplementaryMaterials/viperSupplementaryMaterials.pdf)),
 * The VIPER data ([Documentation.html](http://htmlpreview.github.com/?https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/00Index.html), [Documentation.pdf](https://github.com/DIDSR/iMRMC/blob/master/Rpackage/viperData/man/000viperDataDocumentation.pdf)),
 * [The VIPER electronic case report form,](https://github.com/DIDSR/iMRMC/blob/gh-pages/000_resources/VIPER/eCRF-v4.pdf) and
