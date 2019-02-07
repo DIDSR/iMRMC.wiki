@@ -1,0 +1,1 @@
+{{#externalredirect: http://www.mediawiki.org}} 
