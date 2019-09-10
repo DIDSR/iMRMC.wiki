@@ -1,1 +1,4 @@
-This is where we will put a description and links to Silvina's data. I think the data itself will be uploaded to the main repo. I don't see a way to upload data in the wiki itself.
+Here is a link to the data:
+* GitHub ReadMe: https://didsr.github.io/colorScaleStudyData/
+* GitHub repository https://github.com/DIDSR/colorScaleStudyData
+* GitHub release: https://github.com/DIDSR/colorScaleStudyData/releases
