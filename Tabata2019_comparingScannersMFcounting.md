@@ -1,3 +1,4 @@
-This is a placeholder for supplementary materials for "Validation of mitotic cell quantification via microscopy and multiple whole-slide scanners."
-
-Data is forthcoming.
+Here are links to the data:
+* GitHub README: https://didsr.github.io/mitoticFigureCounts
+* GitHub repository: https://github.com/DIDSR/mitoticFigureCounts
+* GitHub repository: https://github.com/DIDSR/mitoticFigureCounts/releases
