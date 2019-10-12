@@ -1,6 +1,6 @@
 # Supplementary Material for, "Validation of mitotic cell quantification via microscopy and multiple whole-slide scanners"
 
-__[Link to full README.md](https://didsr.github.io/mitoticFigureCounts/inst/extra/man/dfClassify20180627.html)__
+__[Link to full README.md](https://didsr.github.io/mitoticFigureCounts)__
 
 The [Mitotic Figure Counts repository](https://github.com/DIDSR/mitoticFigureCounts/tree/master) contains the data, functions, and markdown files for a study comparing mitotic figure counting performance based on whole slide images (WSI images) from four scanners to the counts from a miscroscope.
 
