@@ -1,4 +1,5 @@
 # Supplementary Material for, "Validation of mitotic cell quantification via microscopy and multiple whole-slide scanners"
+#### A GitHub repository and R package called "mitoticFigureCounts"
 
 __[Link to full README.md](https://didsr.github.io/mitoticFigureCounts)__
 
