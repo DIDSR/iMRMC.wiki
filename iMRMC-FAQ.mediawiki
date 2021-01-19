@@ -1,3 +1,5 @@
 [[Estimate sensitivity and specificity|Can iMRMC estimate sensitivity and specificity?]]
 
 [[MRMC-analysis-of-binary-data|Can iMRMC analyze binary data?]]
+
+[[Run-On-The-Command-Line|Can iMRMC run on the command line (batch mode)?]]
