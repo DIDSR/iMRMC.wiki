@@ -11,7 +11,7 @@ Here are the instructions to run iMRMC from the command line with the following 
 4. This process can be prepared in a .bat file and executed with a double click.
 
 ### Linux
-The instructions are the same as above except that it is necessary to manage the X11 server. We have had success with a single command:
+The instructions for Linux are the same as for Windows. If you get an error such as `No X11 DISPLAY variable was set` or `Can't connect to X11 window server`, then install Xvfb and use
 * `xvfb-run java -jar iMRMC-v4.0.3.jar input.imrmc`
 
 We have also had success with the following two step process:
