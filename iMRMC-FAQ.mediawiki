@@ -4,4 +4,4 @@
 
 [[Run-On-The-Command-Line|Can iMRMC run on the command line (batch mode)?]]
 
-[[https://github.com/DIDSR/iMRMC/wiki/Why-doesn't-doIMRMC-in-the-R-package-work%3F]]
+[[Why doesn't doIMRMC in the R package work?]]
