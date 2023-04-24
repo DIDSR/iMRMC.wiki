@@ -1,3 +1,5 @@
+[Can iMRMC estimate sensitivity and specificity?](Estimate-sensitivity-and-specificity.mediawiki)
+
 [[Estimate sensitivity and specificity|Can iMRMC estimate sensitivity and specificity?]]
 
 [[MRMC-analysis-of-binary-data|Can iMRMC analyze binary data?]]
