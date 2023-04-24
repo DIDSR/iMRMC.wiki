@@ -3,5 +3,7 @@
 [[MRMC-analysis-of-binary-data|Can iMRMC analyze binary data?]]
 
 [[Run-On-The-Command-Line|Can iMRMC run on the command line (batch mode)?]]
+[Can iMRMC run on the command line (batch mode)?](Run-On-The-Command-Line.md)
 
 [[Why does doIMRMC in the R package NOT work]]
+
