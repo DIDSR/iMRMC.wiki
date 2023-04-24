@@ -10,3 +10,4 @@
 
 [[Why does doIMRMC in the R package NOT work]]
 
+[Why doesn't doIMRMC in the R package work?](Why-does-doIMRMC-in-the-R-package-NOT-work)
