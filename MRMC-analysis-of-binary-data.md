@@ -17,106 +17,36 @@ The first section of an iMRMC input file contains the study description. After t
 *Map each of your binary "success" observations to a row of the input file. Each row corresponds to a readerID, caseID, modalityID, and the observation success result (Correct=1, Incorrect=0). 
 *Create fake observations of the ROC "non-disease" cases. For each reader, fake case, and modality where there are actual cases, create a fake observation with the score = 0.5. If a reader does not read in a modality, don't bother creating fake data for that modality.
 
-{| class="wikitable" style="float:left; margin-right: 10px;"
-|-
-! Case Category
-! Reader decision
-! Binary decision
-|- 
-| rowspan="2" |Actual case
-| Correct
-| 1
-|-
-| Incorrect
-| 0
-|-
-| Fake case
-| NA
-| 0.5
-|}
+| Case Category | Reader decision | Binary decision |
+|:-------------:|:---------------:|:---------------:|
+|  Actual Case  |    Correct      |         1       |
+|  Actual Case  |    Incorrect    |       0         |
+|    Fake Case  |        NA       |       0.5       |
 
 
 ### 3. Example
 Reading result:
-{| class="wikitable" style="float:left; margin-right: 10px;"
-|-
-! Case ID
-! Reader1 decision
-! Reader2 decision
-|-  
-|Actual1
-|Correct
-|Incorrect
-|-
-|Actual2
-|Incorrect
-|Correct
-|}
+
+|  Case ID   |  Reader1 decision  |  Reader2 decision  |
+|:----------:|:------------------:|:------------------:|
+|  Actual1   |      Correct       |      Incorrect     |
+|  Actual2   |    Incorrect       |      Correct       |
+
 
 Input file: (Add two Fake cases, assume only one modality: "modalityA")
-{|- 
-! readerID
-! caseID
-! modalityID
-! score
-|-
-| truth
-|Actual1
-|truth
-|1
-|-
-| truth
-|Actual2
-|truth
-|1
-|-
-| truth
-|Fake1
-|truth
-|0
-|-
-| truth
-|Fake2
-|truth
-|0
-|-
-|Reader1
-|Actual1
-|modalityA
-|1
-|-
-|Reader1
-|Actual2
-|modalityA
-|0
-|-
-|Reader1
-|Fake1
-|modalityA
-|0.5
-|-
-|Reader1
-|Fake2
-|modalityA
-|0.5
-|-
-|Reader2
-|Actual1
-|modalityA
-|0
-|-
-|Reader2
-|Actual2
-|modalityA
-|1
-|-
-|Reader2
-|Fake1
-|modalityA
-|0.5
-|-
-|Reader2
-|Fake2
-|modalityA
-|0.5
-|}
+
+|  readerID  |  caseID  |  modalityID  |   score   |
+|:----------:|:--------:|:------------:|:---------:|
+|    truth   | Actual1  |    truth     |     1     | 
+|    truth   | Actual2  |    truth     |     1     |
+|   truth    |   Fake1  |    truth     |     0     |
+|   truth    |  Fake2   |    truth     |     0     |
+|  Reader1   |  Actual1 |  modalityA   |     1     |
+|  Reader1   |  Actual2 |  modalityA   |     0     |
+|   Reader1  |   Fake1  |   modalityA  |     0.5   |
+|   Reader1  |  Fake2   |  modalityA   |     0.5   |
+|  Reader2   |  Actual1 |  modalityA   |     0     |
+|  Reader2   |  Actual2 |  modalityA   |     1     |
+|   Reader2  |   Fake1  |   modalityA  |     0.5   |
+|   Reader2  |  Fake2   |  modalityA   |     0.5   |
+
