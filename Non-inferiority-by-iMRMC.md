@@ -8,8 +8,8 @@ study?” issue on the package’s Github repository
 (<https://github.com/DIDSR/iMRMC/issues/31#issuecomment-1368940679>), we
 have developed an example guide using the R package that demonstrates
 using the iMRMC software to help future users.
-This wiki page is based on this R markdown file that contains the R code
-for reproducing the results: [LINK](assets/Non-inferiority-by-iMRMC.rmd).
+This wiki page is based on an R markdown file that contains the R code
+for reproducing the results: [LINK to R markdown file](assets/Non-inferiority-by-iMRMC.rmd).
 
 The issue asked how to find the p-value of a noninferiority study
 comparing split-plot radiologist reads against an AI reading all cases.
